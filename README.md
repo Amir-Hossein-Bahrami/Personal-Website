@@ -1,2 +1,6 @@
-# Personal-Website
-My personal portfolio website, showcasing my projects, technical skills, and journey as a software developer.
+## Copyright
+
+© 2026 Amir Hossein Bahrami. All rights reserved.
+
+This repository is intended for educational and portfolio viewing purposes only.
+Unauthorized copying, modification, redistribution, or commercial use is prohibited, except as permitted by applicable law and GitHub's Terms of Service.
